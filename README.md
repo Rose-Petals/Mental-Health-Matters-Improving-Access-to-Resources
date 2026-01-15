@@ -12,7 +12,7 @@
 | Ariana Yahia       | @ArianaY123   | Data Cleaning, Statistical Analysis, Building and Tuning Decision Tree Model             |
 | Chinny Igwuilo     | @ChinnyIgwuilo| Decision Tree Model tuning                                                               |
 | Fnu Pankhuri       | @Rose-Petals  | Data Cleaning and exploration, Logistic Regression, Project Management                   |
-| Mofe Sam-Adelusimo | @mofex99      |                                                                                          |
+| Mofe Sam-Adelusimo | @mofex99      | Random Forest Tree Model building and training, and Data Cleaning                        |
 | Shreena Thakker    | @shreenat     | Data Cleaning, Statistical Analysis, Decision Tree Model Tuning, Gradient Descent Model  |
 
 ---
